@@ -79,12 +79,12 @@ const serviceGroups = [
 
 export default function ServicesPage() {
   return (
-    <main className="bg-white text-slate-800">
-      <section className="bg-[#122d4d] px-6 pb-20 pt-36 text-white sm:pt-40">
+    <main className="bg-[#142d50] text-white">
+      <section className="bg-[#0e2342] px-6 pb-20 pt-36 text-white sm:pt-40">
         <div className="mx-auto max-w-7xl">
           <p
             data-aos="fade-up"
-            className="text-sm font-bold uppercase tracking-[0.2em] text-orange-300"
+            className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-300"
           >
             Services
           </p>
@@ -111,7 +111,7 @@ export default function ServicesPage() {
             href="#service-list"
             data-aos="fade-up"
             data-aos-delay="220"
-            className="mt-8 inline-flex items-center gap-3 rounded-xl bg-orange-600 px-6 py-3.5 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-orange-500 hover:shadow-lg"
+            className="mt-8 inline-flex items-center gap-3 rounded-xl bg-blue-600 px-6 py-3.5 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-blue-700 hover:shadow-lg"
           >
             Find the Right Service
             <ArrowDown size={18} aria-hidden="true" />
@@ -121,17 +121,17 @@ export default function ServicesPage() {
 
       <section
         id="service-list"
-        className="scroll-mt-28 bg-[#f4f7fb] px-6 py-20"
+        className="scroll-mt-28 bg-[#0b1b36] px-6 py-20"
       >
         <div className="mx-auto max-w-7xl">
           <div className="mb-12 max-w-3xl" data-aos="fade-up">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-orange-600">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-500">
               Explore our services
             </p>
-            <h2 className="mt-4 text-3xl font-bold text-[#122d4d] sm:text-4xl">
+            <h2 className="mt-4 text-3xl font-bold text-white sm:text-4xl">
               Choose one service or bring several together
             </h2>
-            <p className="mt-5 leading-8 text-slate-600">
+            <p className="mt-5 leading-8 text-slate-300">
               Take a full monthly programme or one specialist service. We
               define deliverables after discussing your goal, setup and
               resources.
@@ -147,25 +147,25 @@ export default function ServicesPage() {
                   key={group.title}
                   data-aos="fade-up"
                   data-aos-delay={(index % 3) * 80}
-                  className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400 hover:shadow-xl sm:p-7"
+                  className="group rounded-2xl border border-cyan-200/10 bg-[#142d50] p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-cyan-300 hover:shadow-xl sm:p-7"
                 >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-orange-50 text-orange-600 transition-colors group-hover:bg-orange-100">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-300/10 text-cyan-500 transition-colors group-hover:bg-blue-700/20">
                     <Icon size={22} aria-hidden="true" />
                   </div>
 
-                  <h3 className="mt-5 text-xl font-semibold text-[#122d4d]">
+                  <h3 className="mt-5 text-xl font-semibold text-white">
                     {group.title}
                   </h3>
-                  <p className="mt-3 min-h-20 leading-7 text-slate-600">
+                  <p className="mt-3 min-h-20 leading-7 text-slate-300">
                     {group.description}
                   </p>
 
-                  <ul className="mt-5 space-y-2 border-t border-slate-200 pt-5">
+                  <ul className="mt-5 space-y-2 border-t border-cyan-200/10 pt-5">
                     {group.services.map((service) => (
                       <li key={service.href}>
                         <Link
                           href={service.href}
-                          className="group/link inline-flex items-center gap-2 text-sm text-slate-700 transition-colors hover:text-orange-600"
+                          className="group/link inline-flex items-center gap-2 text-sm text-slate-200 transition-colors hover:text-cyan-500"
                         >
                           {service.label}
                           <ArrowUpRight
@@ -184,13 +184,13 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="bg-white px-6 py-20">
+      <section className="bg-[#142d50] px-6 py-20">
         <div
           data-aos="fade-up"
-          className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-7 rounded-3xl bg-[#122d4d] p-8 text-white sm:p-10 lg:flex-row lg:items-center"
+          className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-7 rounded-3xl bg-[#0e2342] p-8 text-white sm:p-10 lg:flex-row lg:items-center"
         >
           <div>
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-orange-300">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-300">
               Choosing your scope
             </p>
             <h2 className="mt-3 text-2xl font-bold sm:text-3xl">
@@ -204,7 +204,7 @@ export default function ServicesPage() {
 
           <Link
             href="/contact"
-            className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-orange-600 px-6 py-3.5 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-orange-500 hover:shadow-lg"
+            className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-blue-600 px-6 py-3.5 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-blue-700 hover:shadow-lg"
           >
             Talk to Our Team
             <ArrowUpRight size={18} aria-hidden="true" />

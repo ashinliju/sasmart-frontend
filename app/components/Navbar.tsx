@@ -156,7 +156,7 @@ export default function Navbar() {
   }
 
   return (
-    <nav className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#101B35] text-white shadow-md">
+    <nav className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#0b1b36] text-white shadow-md">
       <div className="relative mx-auto flex min-h-[76px] max-w-[1500px] items-center justify-between gap-5 px-4 sm:px-8">
         {/* Logo */}
         <Link
@@ -216,7 +216,7 @@ export default function Navbar() {
 
                 {hasMenu && item.children && (
                   <div
-                    className={`absolute inset-x-0 top-full grid grid-cols-[minmax(200px,24%)_1fr] border-t border-white/10 bg-[#101B35] px-8 pb-8 pt-7 shadow-xl ${
+                    className={`absolute inset-x-0 top-full grid grid-cols-[minmax(200px,24%)_1fr] border-t border-white/10 bg-[#0b1b36] px-8 pb-8 pt-7 shadow-xl ${
                       isActive ? "visible" : "invisible"
                     }`}
                   >
@@ -336,7 +336,7 @@ export default function Navbar() {
                 </div>
 
                 {hasMenu && item.children && isExpanded && (
-                  <ul className="mb-2 ml-3 space-y-1 rounded-lg border border-white/10 bg-[#0C152B] p-3">
+                  <ul className="mb-2 ml-3 space-y-1 rounded-lg border border-white/10 bg-[#07172d] p-3">
                     {item.children.map((child) => (
                       <li key={child.href}>
                         <Link
@@ -358,7 +358,7 @@ export default function Navbar() {
             <Link
               href="/contact"
               onClick={closeMenus}
-              className="block rounded-lg bg-[#3563E9] px-5 py-2.5 text-center text-sm font-semibold text-white"
+              className="block rounded-lg bg-blue-600 px-5 py-2.5 text-center text-sm font-semibold text-white"
             >
               Talk to Our Team
             </Link>

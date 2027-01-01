@@ -39,13 +39,20 @@ const homeSections = [
   },
 ];
 
+const processSteps = [
+  ["01", "Learn", "Understand your goals and business."],
+  ["02", "Plan", "Study your market and propose a direction."],
+  ["03", "Deliver", "Plan the work and carry out what you approve."],
+  ["04", "Review", "Review results and refine the work."],
+];
+
 export default function HomePage() {
   return (
-    <main className="overflow-hidden bg-white text-slate-800">
+    <main className="overflow-hidden bg-[#0b1b36] text-white">
       {/* Hero */}
       <section
         id="home"
-        className="relative flex min-h-[680px] items-center overflow-hidden bg-[#122d4d] text-white md:min-h-[760px]"
+        className="relative flex min-h-[680px] items-center overflow-hidden bg-[#0b1b36] md:min-h-[760px]"
       >
         <Image
           src="/images/orbit.webp"
@@ -55,14 +62,13 @@ export default function HomePage() {
           sizes="100vw"
           className="object-cover object-center"
         />
-
-        <div className="absolute inset-0 bg-gradient-to-r from-[#122d4d] via-[#122d4d]/90 to-[#122d4d]/35" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#122d4d]/75 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0b1b36] via-[#10294c]/90 to-[#0b1b36]/40" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0b1b36]/80 via-transparent to-transparent" />
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-24 lg:px-8">
           <div
             data-aos="fade-up"
-            className="inline-flex items-center gap-2 rounded-full border border-cyan-300/30 bg-orange-300/10 px-4 py-2 text-sm font-medium text-cyan-500 backdrop-blur-sm"
+            className="inline-flex items-center gap-2 rounded-full border border-cyan-300/30 bg-cyan-300/10 px-4 py-2 text-sm font-medium text-cyan-200 backdrop-blur-sm"
           >
             <span className="h-2 w-2 rounded-full bg-cyan-400" />
             SASmart Solution
@@ -74,7 +80,7 @@ export default function HomePage() {
             className="mt-7 max-w-4xl text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-7xl"
           >
             Marketing Built Around the Way{" "}
-            <span className="text-cyan-400">Your Business Grows</span>
+            <span className="text-cyan-300">Your Business Grows</span>
           </h1>
 
           <p
@@ -94,7 +100,7 @@ export default function HomePage() {
           >
             <Link
               href="/contact"
-              className="group inline-flex items-center gap-3 rounded-xl bg-blue-600 px-6 py-3.5 font-semibold text-white shadow-lg shadow-orange-950/30 transition duration-300 hover:-translate-y-1 hover:bg-blue-800 hover:shadow-xl"
+              className="group inline-flex items-center gap-3 rounded-xl bg-blue-600 px-6 py-3.5 font-semibold text-[#07172d] shadow-lg shadow-cyan-950/30 transition duration-300 hover:-translate-y-1 hover:bg-blue-700 hover:shadow-xl"
             >
               Discuss Your Marketing Goals
               <ArrowUpRight
@@ -106,7 +112,7 @@ export default function HomePage() {
 
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 rounded-xl border border-white/25 bg-white/10 px-6 py-3.5 font-semibold text-white backdrop-blur-sm transition duration-300 hover:-translate-y-1 hover:border-orange-300/70 hover:bg-orange-300/10"
+              className="inline-flex items-center gap-2 rounded-xl border border-white/25 bg-white/10 px-6 py-3.5 font-semibold text-white backdrop-blur-sm transition duration-300 hover:-translate-y-1 hover:border-cyan-300/70 hover:bg-blue-700/10"
             >
               Explore Services
               <ArrowDown size={17} aria-hidden="true" />
@@ -119,15 +125,15 @@ export default function HomePage() {
             className="mt-14 flex flex-wrap gap-x-8 gap-y-3 text-sm text-slate-300"
           >
             <span className="flex items-center gap-2">
-              <Check size={16} className="text-cyan-400" />
+              <Check size={16} className="text-cyan-300" />
               Strategy-led planning
             </span>
             <span className="flex items-center gap-2">
-              <Check size={16} className="text-cyan-400" />
+              <Check size={16} className="text-cyan-300" />
               Creative and digital delivery
             </span>
             <span className="flex items-center gap-2">
-              <Check size={16} className="text-cyan-400" />
+              <Check size={16} className="text-cyan-300" />
               Clear performance reviews
             </span>
           </div>
@@ -135,16 +141,17 @@ export default function HomePage() {
       </section>
 
       {/* Intro */}
-      <section className="relative bg-white px-6 py-20 md:py-28">
+      <section className="bg-[#0e2342] px-6 py-20 md:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <div data-aos="fade-up">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-orange-600">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-300">
               A thoughtful starting point
             </p>
-            <h2 className="mt-4 text-3xl font-bold leading-tight text-[#122d4d] md:text-5xl">
-              Start with what your business needs.
+            <h2 className="mt-4 text-3xl font-bold leading-tight text-white md:text-5xl">
+              Start with what your{" "}
+              <span className="text-cyan-300">business needs.</span>
             </h2>
-            <p className="mt-5 leading-7 text-slate-600">
+            <p className="mt-5 leading-7 text-slate-300">
               We learn about your business before recommending the channels and
               work that fit your goals.
             </p>
@@ -156,15 +163,15 @@ export default function HomePage() {
                 key={section.number}
                 data-aos="fade-up"
                 data-aos-delay={index * 75}
-                className="group rounded-2xl border border-slate-200 bg-slate-50 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-300 hover:bg-white hover:shadow-xl"
+                className="group rounded-2xl border border-cyan-200/10 bg-[#142d50] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-300/50 hover:bg-[#18365d] hover:shadow-xl"
               >
-                <span className="text-sm font-bold text-orange-600">
+                <span className="text-sm font-bold text-cyan-300">
                   {section.number}
                 </span>
-                <h3 className="mt-3 text-lg font-bold text-[#122d4d]">
+                <h3 className="mt-3 text-lg font-bold text-white">
                   {section.title}
                 </h3>
-                <p className="mt-3 text-sm leading-6 text-slate-600">
+                <p className="mt-3 text-sm leading-6 text-slate-300">
                   {section.text}
                 </p>
               </article>
@@ -174,23 +181,24 @@ export default function HomePage() {
       </section>
 
       {/* Services */}
-      <section id="services" className="bg-[#f4f7fb] px-6 py-20 md:py-28">
+      <section id="services" className="bg-[#0b1b36] px-6 py-20 md:py-28">
         <div className="mx-auto max-w-7xl">
           <div
             data-aos="fade-up"
             className="flex flex-col justify-between gap-5 md:flex-row md:items-end"
           >
             <div>
-              <p className="text-sm font-bold uppercase tracking-[0.2em] text-orange-600">
+              <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-300">
                 Services that work together
               </p>
-              <h2 className="mt-4 max-w-2xl text-3xl font-bold text-[#122d4d] md:text-5xl">
-                The right support for each part of your growth.
+              <h2 className="mt-4 max-w-2xl text-3xl font-bold text-white md:text-5xl">
+                The right support for each part of your{" "}
+                <span className="text-cyan-300">growth.</span>
               </h2>
             </div>
             <Link
               href="/services"
-              className="group inline-flex w-fit items-center gap-2 font-semibold text-[#122d4d] transition hover:text-orange-600"
+              className="group inline-flex w-fit items-center gap-2 font-semibold text-cyan-200 transition hover:text-cyan-300"
             >
               View all services
               <ArrowUpRight
@@ -200,7 +208,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <p data-aos="fade-up" className="mt-5 max-w-3xl leading-7 text-slate-600">
+          <p data-aos="fade-up" className="mt-5 max-w-3xl leading-7 text-slate-300">
             Choose one service or join several into a single programme:
             marketing strategy; social media marketing and optimisation; Meta,
             Google and YouTube ads; SEO and local SEO; content, design, video
@@ -215,14 +223,14 @@ export default function HomePage() {
                 href={service.href}
                 data-aos="fade-up"
                 data-aos-delay={(index % 3) * 75}
-                className="group flex items-center justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400 hover:shadow-lg"
+                className="group flex items-center justify-between rounded-xl border border-cyan-200/10 bg-[#142d50] p-5 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-300/50 hover:bg-[#18365d] hover:shadow-lg"
               >
-                <span className="font-semibold text-[#122d4d] transition-colors group-hover:text-orange-600">
+                <span className="font-semibold text-white transition-colors group-hover:text-cyan-300">
                   {service.label}
                 </span>
                 <ArrowUpRight
                   size={18}
-                  className="text-slate-400 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-orange-600"
+                  className="text-slate-400 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-cyan-300"
                 />
               </Link>
             ))}
@@ -231,14 +239,15 @@ export default function HomePage() {
       </section>
 
       {/* Engagement process */}
-      <section className="bg-[#122d4d] px-6 py-20 text-white md:py-28">
+      <section className="bg-[#10294c] px-6 py-20 text-white md:py-28">
         <div className="mx-auto max-w-7xl">
           <div data-aos="fade-up" className="max-w-3xl">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-400">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-300">
               How an engagement runs
             </p>
             <h2 className="mt-4 text-3xl font-bold md:text-5xl">
-              A clear plan, steady delivery, regular review.
+              A clear plan, steady delivery,{" "}
+              <span className="text-cyan-300">regular review.</span>
             </h2>
             <p className="mt-5 leading-7 text-slate-300">
               Learn your goals, study the market and your online presence,
@@ -248,21 +257,14 @@ export default function HomePage() {
           </div>
 
           <div className="mt-12 grid gap-4 md:grid-cols-4">
-            {[
-              ["01", "Learn", "Understand your goals and business."],
-              ["02", "Plan", "Study your market and propose a direction."],
-              ["03", "Deliver", "Plan the work and carry out what you approve."],
-              ["04", "Review", "Review results and refine the work."],
-            ].map(([number, title, text], index) => (
+            {processSteps.map(([number, title, text], index) => (
               <article
                 key={number}
                 data-aos="fade-up"
                 data-aos-delay={index * 75}
                 className="rounded-2xl border border-white/10 bg-white/5 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-300/50 hover:bg-white/10"
               >
-                <span className="text-sm font-bold text-cyan-300">
-                  {number}
-                </span>
+                <span className="text-sm font-bold text-cyan-300">{number}</span>
                 <h3 className="mt-4 text-xl font-bold">{title}</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-300">{text}</p>
               </article>
@@ -272,30 +274,31 @@ export default function HomePage() {
       </section>
 
       {/* Contact call to action */}
-      <section className="relative overflow-hidden bg-white px-6 py-20 md:py-24">
+      <section className="relative overflow-hidden bg-[#0e2342] px-6 py-20 md:py-24">
         <div
           aria-hidden="true"
-          className="absolute -right-20 -top-24 h-72 w-72 rounded-full border-[36px] border-[#122d4d]/5"
+          className="absolute -right-20 -top-24 h-72 w-72 rounded-full border-[36px] border-cyan-300/5"
         />
         <div
           aria-hidden="true"
-          className="absolute -bottom-28 left-1/3 h-64 w-64 rounded-full bg-orange-500/10 blur-3xl"
+          className="absolute -bottom-28 left-1/3 h-64 w-64 rounded-full bg-cyan-400/10 blur-3xl"
         />
 
         <div
           data-aos="fade-up"
-          className="relative mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 overflow-hidden rounded-3xl border border-[#122d4d]/10 bg-[#f4f7fb] p-8 shadow-xl md:flex-row md:items-center md:p-12"
+          className="relative mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 overflow-hidden rounded-3xl border border-cyan-200/10 bg-[#142d50] p-8 shadow-xl md:flex-row md:items-center md:p-12"
         >
           <div className="max-w-2xl">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-orange-600">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-300">
               Begin with a conversation
             </p>
 
-            <h2 className="mt-3 text-3xl font-bold leading-tight text-[#122d4d] md:text-4xl">
-              Tell us where you want to grow.
+            <h2 className="mt-3 text-3xl font-bold leading-tight text-white md:text-4xl">
+              Tell us where you want to{" "}
+              <span className="text-cyan-300">grow.</span>
             </h2>
 
-            <p className="mt-4 leading-7 text-slate-600">
+            <p className="mt-4 leading-7 text-slate-300">
               Share your target, what you have already tried and where you feel
               stuck. We will suggest a sensible first step.
             </p>
@@ -303,7 +306,7 @@ export default function HomePage() {
 
           <Link
             href="/contact"
-            className="group inline-flex shrink-0 items-center gap-3 rounded-xl bg-orange-600 px-6 py-3.5 font-semibold text-white shadow-lg shadow-orange-950/20 transition-all duration-300 hover:-translate-y-1 hover:bg-orange-500 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-2"
+            className="group inline-flex shrink-0 items-center gap-3 rounded-xl bg-blue-600 px-6 py-3.5 font-semibold text-[#07172d] shadow-lg shadow-cyan-950/20 transition-all duration-300 hover:-translate-y-1 hover:bg-blue-700 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#142d50]"
           >
             Discuss Your Marketing Goals
             <ArrowUpRight

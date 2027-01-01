@@ -29,7 +29,7 @@ function StarRating() {
   return (
     <div
       aria-label="5 out of 5 stars"
-      className="flex gap-1 text-lg leading-none text-orange-500"
+      className="flex gap-1 text-lg leading-none text-cyan-400"
     >
       {Array.from({ length: 5 }, (_, index) => (
         <span key={index} aria-hidden="true">
@@ -42,12 +42,12 @@ function StarRating() {
 
 export default function TestimonialsPage() {
   return (
-    <main className="min-h-screen bg-white text-slate-800">
-      <section className="bg-[#122d4d] px-6 pb-16 pt-36 text-white sm:pt-40 md:pb-20">
+    <main className="min-h-screen bg-[#142d50] text-white">
+      <section className="bg-[#0e2342] px-6 pb-16 pt-36 text-white sm:pt-40 md:pb-20">
         <div className="mx-auto max-w-7xl">
           <p
             data-aos="fade-up"
-            className="text-sm font-bold uppercase tracking-[0.2em] text-orange-300"
+            className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-300"
           >
             About Us / Testimonials
           </p>
@@ -71,29 +71,29 @@ export default function TestimonialsPage() {
         </div>
       </section>
 
-      <section className="bg-[#f4f7fb] px-6 py-16 md:py-20">
+      <section className="bg-[#0b1b36] px-6 py-16 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-5 md:grid-cols-2">
           {testimonials.map((testimonial, index) => (
             <figure
               key={testimonial.name}
               data-aos="fade-up"
               data-aos-delay={(index % 2) * 75}
-              className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-300 hover:shadow-xl sm:p-8"
+              className="group flex h-full flex-col rounded-2xl border border-cyan-200/10 bg-[#142d50] p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-cyan-300 hover:shadow-xl sm:p-8"
             >
               <div className="mb-5 flex items-center justify-between">
-                <span className="text-4xl font-bold leading-none text-orange-500">
+                <span className="text-4xl font-bold leading-none text-cyan-400">
                   “
                 </span>
                 <StarRating />
               </div>
 
-              <blockquote className="flex-1 leading-7 text-slate-700">
+              <blockquote className="flex-1 leading-7 text-slate-200">
                 {testimonial.quote}
               </blockquote>
 
-              <figcaption className="mt-7 border-t border-slate-100 pt-5">
-                <p className="font-bold text-[#122d4d]">{testimonial.name}</p>
-                <p className="mt-1 text-sm text-slate-500">
+              <figcaption className="mt-7 border-t border-cyan-200/10 pt-5">
+                <p className="font-bold text-white">{testimonial.name}</p>
+                <p className="mt-1 text-sm text-slate-400">
                   {testimonial.business}
                 </p>
               </figcaption>

@@ -46,12 +46,12 @@ const industries = [
 
 export default function IndustriesWeServePage() {
   return (
-    <main className="min-h-screen bg-white text-slate-800">
-      <section className="bg-[#122d4d] px-6 py-20 text-white md:py-28">
+    <main className="min-h-screen bg-[#142d50] text-white">
+      <section className="bg-[#0e2342] px-6 py-20 text-white md:py-28">
         <div className="mx-auto max-w-7xl">
           <p
             data-aos="fade-up"
-            className="text-sm font-bold uppercase tracking-[0.2em] text-orange-300"
+            className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-300"
           >
             Industries We Serve
           </p>
@@ -73,21 +73,21 @@ export default function IndustriesWeServePage() {
             We shape marketing around your category, audience and offer.
           </p>
 
-          <div className="mt-8 h-1 w-20 rounded-full bg-orange-500" />
+          <div className="mt-8 h-1 w-20 rounded-full bg-cyan-400" />
         </div>
       </section>
 
-      <section className="bg-[#f4f7fb] px-6 py-16 md:py-24">
+      <section className="bg-[#0b1b36] px-6 py-16 md:py-24">
         <div className="mx-auto max-w-7xl">
           <div
             data-aos="fade-up"
             className="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end"
           >
             <div>
-              <p className="text-sm font-bold uppercase tracking-[0.2em] text-orange-600">
+              <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-500">
                 Our industries
               </p>
-              <h2 className="mt-3 text-3xl font-bold text-[#122d4d] md:text-4xl">
+              <h2 className="mt-3 text-3xl font-bold text-white md:text-4xl">
                 Explore how we support your sector
               </h2>
             </div>
@@ -100,24 +100,24 @@ export default function IndustriesWeServePage() {
                 href={industry.href}
                 data-aos="fade-up"
                 data-aos-delay={(index % 3) * 75}
-                className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-400 hover:shadow-xl"
+                className="group rounded-2xl border border-cyan-200/10 bg-[#142d50] p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-cyan-300 hover:shadow-xl"
               >
-                <div className="mb-5 h-1 w-12 rounded-full bg-orange-500 transition-all duration-300 group-hover:w-20" />
+                <div className="mb-5 h-1 w-12 rounded-full bg-cyan-400 transition-all duration-300 group-hover:w-20" />
 
                 <div className="flex items-start justify-between gap-4">
-                  <h3 className="text-xl font-bold text-[#122d4d] transition-colors group-hover:text-orange-600">
+                  <h3 className="text-xl font-bold text-white transition-colors group-hover:text-cyan-500">
                     {industry.title}
                   </h3>
                   <ArrowUpRight
                     size={20}
                     aria-hidden="true"
-                    className="shrink-0 text-slate-400 transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-orange-600"
+                    className="shrink-0 text-slate-400 transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-cyan-500"
                   />
                 </div>
 
-                <p className="mt-3 leading-7 text-slate-600">{industry.text}</p>
+                <p className="mt-3 leading-7 text-slate-300">{industry.text}</p>
 
-                <span className="mt-6 inline-block text-sm font-semibold text-[#122d4d] group-hover:text-orange-600">
+                <span className="mt-6 inline-block text-sm font-semibold text-white group-hover:text-cyan-500">
                   Explore industry
                 </span>
               </Link>
@@ -126,13 +126,13 @@ export default function IndustriesWeServePage() {
         </div>
       </section>
 
-      <section className="bg-white px-6 py-16 md:py-20">
+      <section className="bg-[#142d50] px-6 py-16 md:py-20">
         <div
           data-aos="fade-up"
-          className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 rounded-3xl bg-[#122d4d] p-8 text-white md:flex-row md:items-center md:p-12"
+          className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 rounded-3xl bg-[#0e2342] p-8 text-white md:flex-row md:items-center md:p-12"
         >
           <div className="max-w-2xl">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-orange-300">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-300">
               Start a conversation
             </p>
             <h2 className="mt-3 text-3xl font-bold md:text-4xl">
@@ -142,7 +142,7 @@ export default function IndustriesWeServePage() {
 
           <Link
             href="/contact"
-            className="group inline-flex shrink-0 items-center gap-3 rounded-xl bg-orange-600 px-6 py-3.5 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-orange-500 hover:shadow-xl"
+            className="group inline-flex shrink-0 items-center gap-3 rounded-xl bg-blue-600 px-6 py-3.5 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-blue-700 hover:shadow-xl"
           >
             Discuss Your Industry
             <ArrowUpRight

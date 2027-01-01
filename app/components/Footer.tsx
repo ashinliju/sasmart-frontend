@@ -19,7 +19,7 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="mt-auto bg-[#101B35] text-white">
+    <footer className="mt-auto bg-[#0b1b36] text-white">
       <div className="mx-auto max-w-screen-xl px-6 py-10">
         <div className="grid gap-8 md:grid-cols-3">
           {/* Company */}
@@ -113,7 +113,7 @@ export default function Footer() {
               href={social.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-medium text-slate-300 transition hover:border-cyan-400/50 hover:bg-cyan-400/10 hover:text-cyan-300"
+              className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-medium text-slate-300 transition hover:border-cyan-400/50 hover:bg-blue-700/10 hover:text-cyan-300"
             >
               {social.name}
               <ArrowUpRight size={14} aria-hidden="true" />

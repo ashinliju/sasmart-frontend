@@ -46,10 +46,10 @@ export default function FAQPage() {
   const [openQuestion, setOpenQuestion] = useState<number | null>(null);
 
   return (
-    <main className="min-h-screen bg-white text-slate-800">
-      <section className="bg-[#122d4d] px-6 pb-16 pt-36 text-white sm:pt-40 md:pb-20">
+    <main className="min-h-screen bg-[#142d50] text-white">
+      <section className="bg-[#0e2342] px-6 pb-16 pt-36 text-white sm:pt-40 md:pb-20">
         <div className="mx-auto max-w-7xl">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-orange-300">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-300">
             Free Resources / FAQ
           </p>
 
@@ -64,7 +64,7 @@ export default function FAQPage() {
         </div>
       </section>
 
-<section className="bg-[#f4f7fb] px-6 py-16 md:py-20">
+<section className="bg-[#0b1b36] px-6 py-16 md:py-20">
   <div className="mx-auto grid max-w-7xl grid-cols-1 gap-4 sm:grid-cols-1 lg:grid-cols-2">
     {questions.map((item, index) => {
       const isOpen = openQuestion === index;
@@ -75,7 +75,7 @@ export default function FAQPage() {
           key={item.question}
           data-aos="fade-up"
           data-aos-delay={(index % 4) * 60}
-          className="h-fit overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:border-orange-300 hover:shadow-md"
+          className="h-fit overflow-hidden rounded-2xl border border-cyan-200/10 bg-[#142d50] shadow-sm transition-all duration-300 hover:border-cyan-300 hover:shadow-md"
         >
           <button
             type="button"
@@ -84,13 +84,13 @@ export default function FAQPage() {
             onClick={() => setOpenQuestion(isOpen ? null : index)}
             className="flex min-h-24 w-full items-center justify-between gap-4 p-5 text-left"
           >
-            <span className="font-semibold text-[#122d4d]">
+            <span className="font-semibold text-white">
               {item.question}
             </span>
 
             <span
               aria-hidden="true"
-              className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-orange-50 text-xl font-medium text-orange-600 transition-transform duration-300 ${
+              className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cyan-300/10 text-xl font-medium text-cyan-500 transition-transform duration-300 ${
                 isOpen ? "rotate-45" : ""
               }`}
             >
@@ -101,7 +101,7 @@ export default function FAQPage() {
           <div
             id={answerId}
             hidden={!isOpen}
-            className="border-t border-slate-100 px-5 pb-5 pt-4 text-slate-600"
+            className="border-t border-cyan-200/10 px-5 pb-5 pt-4 text-slate-300"
           >
             <p className="leading-7">{item.answer}</p>
           </div>
@@ -111,10 +111,10 @@ export default function FAQPage() {
   </div>
 </section>
 
-      <section className="bg-white px-6 py-16 md:py-20">
+      <section className="bg-[#142d50] px-6 py-16 md:py-20">
   <div
     data-aos="fade-up"
-    className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-5 rounded-2xl bg-[#122d4d] p-6 text-white md:flex-row md:items-center md:p-8"
+    className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-5 rounded-2xl bg-[#0e2342] p-6 text-white md:flex-row md:items-center md:p-8"
   >
     <div>
       <h2 className="text-2xl font-bold">Still have a question?</h2>
@@ -125,7 +125,7 @@ export default function FAQPage() {
 
     <Link
       href="/contact"
-      className="inline-flex shrink-0 items-center justify-center rounded-lg bg-orange-600 px-7 py-3 font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-orange-700 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 focus-visible:ring-offset-[#122d4d]"
+      className="inline-flex shrink-0 items-center justify-center rounded-lg bg-blue-600 px-7 py-3 font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-blue-700 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0e2342]"
     >
       Send Your Question
       <span aria-hidden="true" className="ml-2">
