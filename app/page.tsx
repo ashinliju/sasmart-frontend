@@ -62,9 +62,9 @@ export default function HomePage() {
         <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-24 lg:px-8">
           <div
             data-aos="fade-up"
-            className="inline-flex items-center gap-2 rounded-full border border-orange-300/30 bg-orange-300/10 px-4 py-2 text-sm font-medium text-orange-200 backdrop-blur-sm"
+            className="inline-flex items-center gap-2 rounded-full border border-cyan-300/30 bg-orange-300/10 px-4 py-2 text-sm font-medium text-cyan-500 backdrop-blur-sm"
           >
-            <span className="h-2 w-2 rounded-full bg-orange-400" />
+            <span className="h-2 w-2 rounded-full bg-cyan-400" />
             SASmart Solution
           </div>
 
@@ -119,15 +119,15 @@ export default function HomePage() {
             className="mt-14 flex flex-wrap gap-x-8 gap-y-3 text-sm text-slate-300"
           >
             <span className="flex items-center gap-2">
-              <Check size={16} className="text-orange-400" />
+              <Check size={16} className="text-cyan-400" />
               Strategy-led planning
             </span>
             <span className="flex items-center gap-2">
-              <Check size={16} className="text-orange-400" />
+              <Check size={16} className="text-cyan-400" />
               Creative and digital delivery
             </span>
             <span className="flex items-center gap-2">
-              <Check size={16} className="text-orange-400" />
+              <Check size={16} className="text-cyan-400" />
               Clear performance reviews
             </span>
           </div>
@@ -234,7 +234,7 @@ export default function HomePage() {
       <section className="bg-[#122d4d] px-6 py-20 text-white md:py-28">
         <div className="mx-auto max-w-7xl">
           <div data-aos="fade-up" className="max-w-3xl">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-orange-300">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-400">
               How an engagement runs
             </p>
             <h2 className="mt-4 text-3xl font-bold md:text-5xl">
@@ -258,9 +258,9 @@ export default function HomePage() {
                 key={number}
                 data-aos="fade-up"
                 data-aos-delay={index * 75}
-                className="rounded-2xl border border-white/10 bg-white/5 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-300/50 hover:bg-white/10"
+                className="rounded-2xl border border-white/10 bg-white/5 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-300/50 hover:bg-white/10"
               >
-                <span className="text-sm font-bold text-orange-300">
+                <span className="text-sm font-bold text-cyan-300">
                   {number}
                 </span>
                 <h3 className="mt-4 text-xl font-bold">{title}</h3>
